@@ -132,5 +132,5 @@ PDF/X 认证、ICC/总墨量检查、字体授权判断，也不会上传或自�
 
 ## 许可证
 
-[MIT](LICENSE)。Amazon、Kindle Direct Publishing、KDP、IngramSpark 等名称归
+[MITNC-1.0](LICENSE)。Amazon、Kindle Direct Publishing、KDP、IngramSpark 等名称归
 各自权利人所有。

@@ -7,7 +7,7 @@
 
 [![CI](https://github.com/KanadeK/proofmill/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/proofmill/actions/workflows/ci.yml)
 [![Security](https://github.com/KanadeK/proofmill/actions/workflows/security.yml/badge.svg)](https://github.com/KanadeK/proofmill/actions/workflows/security.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-176b4d.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-315f8c.svg)](pyproject.toml)
 
 ProofMill is a local-first CLI for self-publishers, book designers, and small presses. It
@@ -242,5 +242,5 @@ negative fixture, deterministic output, and a repair instruction. See
 
 ## License
 
-[MIT](LICENSE). Amazon, Kindle Direct Publishing, KDP, IngramSpark, and other product names
+[MITNC-1.0](LICENSE). Amazon, Kindle Direct Publishing, KDP, IngramSpark, and other product names
 belong to their respective owners.
